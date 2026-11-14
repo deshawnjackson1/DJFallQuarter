@@ -1,6 +1,6 @@
 Company Allstate
 
-project template 
+project template Report Card
 
 Research 
 Ethical responsiblity: Doing what is fair honest and responsible.
@@ -18,4 +18,5 @@ Customer privacy and data protection:
 Allstate handles sensitive information, including personal and financial details. Its published policies describe safeguards for customer information, appropriate data use, and measures to prevent unauthorized access. Protecting customer data is both an ethical responsibility and an important part of maintaining public trust.
 
 Assessment: Allstate demonstrates ethical responsibility through formal conduct standards, privacy protections, and reporting mechanisms. The effectiveness of these measures must also be assessed through real-world outcomes.
+
 
