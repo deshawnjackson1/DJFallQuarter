@@ -37,21 +37,38 @@ if __name__=='__main__':
         }
     ]
     @app. routes('/ethical')
-    def Ethical():
-        return render_template("ethical.html")
+    def ethical():
+        # loop through evry dictionary in the reported list 
+        for pillar in reportcard:
+             # Check if this is the "ethical" dictionary 
+            if pillar ["name"] == "ethical":
+             # Send only the ethical dictionary to ethical.html
+             return render_template("ethical.html", pillar = pillar)
 
     @app. routes('/economic')
     def economic():
             # loop through evry dictionary in the reported list 
-            for pillar in reportcard
-            
-            return render_template("economic.html")
+            for pillar in reportcard:
+              # Check if this is the "economic" dictionary 
+              if pillar ["name"] == "economic":
+               # Send only the economic dictionary to economic.html
+               return render_template("economic.html", pillar = pillar)
 
     @app. routes('/legal')
     def legal():
-            return render_template("legal.html")
+            # loop through evry dictionary in the reported list 
+            for pillar in reportcard:
+                    # Check if this is the "legal" dictionary 
+                if pillar ["name"] == "legal":
+                 # Send only the legal dictionary to legal.html
+                 return render_template("legal.html", pillar = pillar)
 
     @app. routes('/philanthropy')
     def philanthropy():
-            return render_template("philanthropy.html")
+            # loop through evry dictionary in the reported list 
+            for pillar in reportcard:
+                # Check if this is the "philantropy" dictionary 
+                if pillar ["name"] == "philantropy":
+                # Send only the philantropy dictionary to philanthropy.html
+                 return render_template("philanthropy.html", pillar = pillar)
 
